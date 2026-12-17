@@ -3,7 +3,7 @@
 
 package:
   name: r-dimred
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aa6bb45d3a89112d8935563b0209bb5a8c45da55b1e933d9daaf178b99007dc7
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
